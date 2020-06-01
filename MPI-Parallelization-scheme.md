@@ -3,7 +3,7 @@
 fix_pimd code consists of several MPI communicators, including. The path integral molecular dynamics (PIMD) is inherently parallel where each bead can be parallelized. In addition, the total number of atoms of the system can be partitioned by domain as the sum of atoms->nlocal.  
 
 ### Communicators
-> universe
+`universe`
 
 ### Variables
 universe->iworld: bead number(from 0 to np-1)
